@@ -74,3 +74,15 @@ NOTE: The bot starts paused by default, you need to press `CAPS LOCK` to start i
 #### `P`
 Cycles through the different Run Modes.
    - Check [Run Modes](https://github.com/spedroq/PROTrainer/wiki/Run-Modes) for more details about all possible modes.
+
+#### `F7` & `F8`
+Creates and deletes a window to limit the area viewed by the bot. 
+ - This is extremely useful to reduce noise in the image that hinders the text recognition reliability. This also makes the image recognition faster since it reduces the number of pixels it has to analyse. So this makes the bot faster and more reliable at reacting to events such as recognising a Pokemon or that your have ran out of PP.
+
+##### Usage
+To make a window:
+* Press `F7` and press the `left-mouse button` on the top left corner of your desired window.
+* Press `F7` and press the `left-mouse button` on the bottom right corner of your desired window.
+
+To reset the window:
+* Press `F8` and press the `left-mouse button` anywhere to reset the window that was previously set.
