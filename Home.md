@@ -59,6 +59,7 @@ Run the following command to install the required packages:
 Add the the directory `radon\pytesseract` to your environment variables path:
  - `<your_specific_path_to_the_protrainer_directory>\PROTrainer\radon\pytesseract`
     - e.x.: `C:\Users\<username>\Documents\GitHub\PROTrainer\radon\pytesseract`
+Remember to restart the terminal (cmd) after adding paths to your environment variables path in order to use them. 😄 
 
 ## Run
 
