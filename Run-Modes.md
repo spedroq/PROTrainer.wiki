@@ -9,7 +9,7 @@ Need to go through the Flash Cave.
 ### Location
 Enter the Flash Cave through Lavender Town, go up the first stairs and take a right toward the Nurse Joy.
 ##### Lavender Town
-![](![](https://prowiki.info/images/7/7b/Lavender_Town.gif))
+![](![](https://prowiki.info/images/7/7b/Lavender_Town.gif)
 ##### Start Location
 The starting location is anywhere in the column above Nurse Joy.
 
