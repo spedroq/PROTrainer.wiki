@@ -27,7 +27,7 @@
                                @@@@@@@@@@@@@@  
 ```   
                                                                                
-
+WARNING: DO NOT RUN THIS FOR PROLONGED PERIODS OF TIME, YOU MIGHT GET BANNED IF YOU ARE NOT CAREFUL AND WE ARE NOT RESPONSIBLE FOR IT. THIS WAS JUST MADE AS A JOKE BACAUSE WE CAN. LOL
 ## Setup
 ### 1. Install python 3 and make sure to add it to your environment variables path.
 Download link:
