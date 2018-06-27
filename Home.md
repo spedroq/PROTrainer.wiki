@@ -6,10 +6,11 @@ Welcome to the PROTrainer!
 ### 1. Install python 3 and make sure to add it to your environment variables path.
 Download link:
  - https://www.python.org/downloads/
-    - In order to add things to your path follow this tutorial:
-       - https://superuser.com/questions/949560/how-do-i-set-system-environment-variables-in-windows-10
-       or
-       - https://www.java.com/en/download/help/path.xml
+
+In order to add things to your path follow this tutorial:
+ - https://superuser.com/questions/949560/how-do-i-set-system-environment-variables-in-windows-10
+or
+ - https://www.java.com/en/download/help/path.xml
 
 
 ### 2. Create a virtual environment and activate it:
