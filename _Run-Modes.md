@@ -7,10 +7,8 @@
 * GhostTowerFarmer
 * CeladonFarmer
 * PikachuFarmer
-* SurfFarmer
-  * Broken
-* VictoryRoadFarmer
-  * Risky to get a ban!
+* SurfFarmer (Broken)
+* VictoryRoadFarmer (Risky to get a ban!)
 ## Johto
 * GolderRodFarmer
 * GolderRodOddishFarmer
