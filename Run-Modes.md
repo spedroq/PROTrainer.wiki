@@ -17,6 +17,7 @@ The starting location is anywhere in the column above Nurse Joy.
 
 #### Preconditions
 Need to have a fishing rod and set it to action item slot 1.
+  - Open the bag and drag the fishing rod onto the action bar item slot 1.
 
 Need access to Vermilion.
 
