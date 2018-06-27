@@ -3,7 +3,28 @@
 ## Kanto
 ### CaveFarmer
 TODO
+
+
 ### FishingRodFarmer
+
+#### Preconditions
+Need to have a fishing rod and set it to action item slot 1.
+
+#### Location
+Located in Vermilion City, this is one of the best early game farming modes.
+
+#### Levels
+Ideal between level 20-40.
+
+#### Pokemons
+Contains:
+ - Krabby
+ - Margikarp
+ - Psyduck
+ - Tentacool
+
+
+
 ### FuchsiaFishFarmer
 TODO
 ### GhostTowerFarmer
