@@ -27,7 +27,6 @@
                                @@@@@@@@@@@@@@  
 ```   
                                                                                
-# How to setup and run PROTrainer
 
 ## Setup
 ### 1. Install python 3 and make sure to add it to your environment variables path.
@@ -63,3 +62,15 @@ Add the the directory `radon\pytesseract` to your environment variables path:
 
 ## Run
 
+You need to run `main.py`.
+
+## Controls
+
+#### `CAPS LOCK`
+Toggles between Pause and Play. If you press `CAPS LOCK` and the bot is paused it will continue its sequence, otherwise it pauses the bot.
+
+NOTE: The bot starts paused by default, you need to press `CAPS LOCK` to start it.
+
+#### `P`
+Cycles through the different Run Modes.
+   - Check [Run Modes](https://github.com/spedroq/PROTrainer/wiki/Run-Modes) for more details about all possible modes.
