@@ -14,7 +14,7 @@ Located in Vermilion City, this is one of the best early game farming modes.
 ##### Vermilion City
 ![](https://prowiki.info/images/8/86/Vermilion_City.gif)
 ##### Start Location
-
+![](https://github.com/spedroq/PROTrainer/blob/master/wiki_images/fishingrodfarmer_start_location.png)
 #### Levels
 Ideal between level 20-40.
 
