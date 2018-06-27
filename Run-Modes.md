@@ -2,11 +2,11 @@
 ## Kanto
 ### CaveFarmer
 
-### Preconditions
+#### Preconditions
 
 Need to go through the Flash Cave.
 
-### Location
+#### Location
 Enter the Flash Cave through Lavender Town, go up the first stairs and take a right toward the Nurse Joy.
 ##### Lavender Town
 ![](https://prowiki.info/images/7/7b/Lavender_Town.gif)
